@@ -1,0 +1,15 @@
+The primary colors of every mixing type are:
+
+Additive Mixing (light):
+* Red
+* Green
+* Blue
+(Often referred to as RGB)
+
+Subtractive Mixing (pigment/paint):
+* Cyan
+* Magenta
+* Yellow
+(Often referred to as CMY, or CMYK when black is included)
+
+* Traditionally, for art and painting, the primary colors for subtractive mixing are considered to be Red, Yellow, and Blue (RYB).
